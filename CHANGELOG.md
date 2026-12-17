@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+## [0.0.54] - 2026-12-17
+
+### Added
+- Portable exports (FU-0186): a platform page (`/platform/export-formats`) describing the four documented export formats (Walrus blob list as JSON and CSV, Token Issuance deployment result, Sealed Storage manifest, Access Gate settings), the rules they share, and the four published JSON Schemas under `/schemas/` (`walrus-blob-list-1`, `token-deployment-1`, `sealed-manifest-1`, `access-gate-settings-1`), with a test that each is valid, addressed by its `$id`, and identical to the copy its library ships. Standards rows for JSON Schema 2020-12 and RFC 4180 CSV. The client libraries move to the releases that export them.
+
 ## [0.0.53] - 2026-12-12
 
 - The head advertises the platform's updates feed (RSS, JSON Feed and Atom) on every page (FU-0188).

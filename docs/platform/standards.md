@@ -87,6 +87,8 @@ obsoleted.
 | [RFC 3339](https://www.rfc-editor.org/rfc/rfc3339) timestamps | every date and time we exchange | across the platform | in use |
 | [Base64url](https://www.rfc-editor.org/rfc/rfc4648) (RFC 4648) | encoding tokens and identifiers in URLs | the content hub, Link in Bio | in use |
 | [OpenAPI 3.1](https://spec.openapis.org/oas/v3.1.0) | describing our HTTP APIs | Link in Bio | in use |
+| [JSON Schema 2020-12](https://json-schema.org/draft/2020-12/release-notes) | the published shape of every portable export file ([Portable exports](/platform/export-formats)) | the Walrus, Token Issuance, Sealed Storage and Access Gate client libraries | in use |
+| [CSV](https://www.rfc-editor.org/rfc/rfc4180) (RFC 4180) | the Walrus blob list as a table, with a guard against spreadsheet formulas | `@meddleware/walrus-storage-client` | in use |
 | [Prometheus text exposition format](https://prometheus.io/docs/instrumenting/exposition_formats/) | service metrics any monitoring system can read | the services | in use |
 
 ## Building, signing and licensing what we ship

@@ -4,6 +4,9 @@
 
 ## [0.0.54] - 2026-12-17
 
+### Changed
+- The runtime image moves to static-server 0.1.16 (Go 1.26.12); the build's dev tooling moves past the vite advisory GHSA-p4f5-76q4-ffq7, so the hash of VitePress's inline theme script in the image's Content-Security-Policy is updated.
+
 ### Added
 - Portable exports (FU-0186): a platform page (`/platform/export-formats`) describing the four documented export formats (Walrus blob list as JSON and CSV, Token Issuance deployment result, Sealed Storage manifest, Access Gate settings), the rules they share, and the four published JSON Schemas under `/schemas/` (`walrus-blob-list-1`, `token-deployment-1`, `sealed-manifest-1`, `access-gate-settings-1`), with a test that each is valid, addressed by its `$id`, and identical to the copy its library ships. Standards rows for JSON Schema 2020-12 and RFC 4180 CSV. The client libraries move to the releases that export them.
 

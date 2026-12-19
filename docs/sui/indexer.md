@@ -5,7 +5,7 @@ description: "The read-only HTTP API for access_gate and sealed-content event hi
 
 # Read indexer
 
-[`sui-indexer`](https://github.com/meddleware-org/sui-indexer) is a lean read-indexer for Meddleware's Sui packages. It polls the
+[`sui-indexer`](https://github.com/meddleware-hq/sui-indexer) is a lean read-indexer for Meddleware's Sui packages. It polls the
 `access_gate` events and `sealed_content::SealedContentPublished` from a Sui full node over gRPC, stores them in PostgreSQL, and serves
 cacheable `GET` pages. Apps use it to list history cheaply and **fall back to the full node when it is unavailable**.
 
@@ -107,7 +107,7 @@ same-origin `/runtime-config.json` (see [the component library](/design-system/c
 
 ## Run your own
 
-Two processes ship in one image (`quay.io/meddleware-org/sui-indexer`, distroless), as two Deployments with separate database roles:
+Two processes ship in one image (`quay.io/meddleware/sui-indexer`, distroless), as two Deployments with separate database roles:
 
 - **`ingest`** is the only writer. It reads `ListEvents` with Mysten's `sui-rpc` client, applies the schema migrations at startup and
   holds a `pg_try_advisory_lock` for the life of the process, so a second writer is refused. It is a singleton by design.

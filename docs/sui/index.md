@@ -26,14 +26,14 @@ Guides for building on Meddleware's Sui Move packages, TypeScript SDKs and hoste
 ## Contract layout
 
 Each Move package lives in its own repository under
-[github.com/meddleware-org](https://github.com/meddleware-org). Its on-chain reference (objects,
+[github.com/meddleware-hq](https://github.com/meddleware-hq). Its on-chain reference (objects,
 functions, events, abort codes) is maintained with the package and imported into this site.
 
 | Repository | Move package | Modules | Depends on | On-chain docs |
 | --- | --- | --- | --- | --- |
-| [`access-gate-sui`](https://github.com/meddleware-org/access-gate-sui) | `access_gate` | `access_gate`: gates, passes (`AccessNFT` / `SoulboundAccessNFT`), purchase with platform commission, single-use `consume`, gate policies | Sui framework only | [overview](/sui/onchain/access-gate/overview) · [dev guide](/sui/onchain/access-gate/dev-guide) · [API](/sui/onchain/access-gate/api-reference) |
-| [`sealed-storage-sui`](https://github.com/meddleware-org/sealed-storage-sui) | `sealed_storage` | `nft_gate` and `timelock` (Seal `seal_approve*` policies); `sealed_content` (discovery registry, not a policy); `config` (version gate) | `access_gate` (git, commit-pinned) | [overview](/sui/onchain/sealed-storage/overview) · [dev guide](/sui/onchain/sealed-storage/dev-guide) · [API](/sui/onchain/sealed-storage/api-reference) |
-| [`token-issuance-template-sui`](https://github.com/meddleware-org/token-issuance-template-sui) | `token_issuance_template` | one module: a coin registered through the coin registry, one coin per publish | Sui framework only | [overview](/sui/onchain/token-issuance/overview) · [dev guide](/sui/onchain/token-issuance/dev-guide) · [API](/sui/onchain/token-issuance/api-reference) |
+| [`access-gate-sui`](https://github.com/meddleware-hq/access-gate-sui) | `access_gate` | `access_gate`: gates, passes (`AccessNFT` / `SoulboundAccessNFT`), purchase with platform commission, single-use `consume`, gate policies | Sui framework only | [overview](/sui/onchain/access-gate/overview) · [dev guide](/sui/onchain/access-gate/dev-guide) · [API](/sui/onchain/access-gate/api-reference) |
+| [`sealed-storage-sui`](https://github.com/meddleware-hq/sealed-storage-sui) | `sealed_storage` | `nft_gate` and `timelock` (Seal `seal_approve*` policies); `sealed_content` (discovery registry, not a policy); `config` (version gate) | `access_gate` (git, commit-pinned) | [overview](/sui/onchain/sealed-storage/overview) · [dev guide](/sui/onchain/sealed-storage/dev-guide) · [API](/sui/onchain/sealed-storage/api-reference) |
+| [`token-issuance-template-sui`](https://github.com/meddleware-hq/token-issuance-template-sui) | `token_issuance_template` | one module: a coin registered through the coin registry, one coin per publish | Sui framework only | [overview](/sui/onchain/token-issuance/overview) · [dev guide](/sui/onchain/token-issuance/dev-guide) · [API](/sui/onchain/token-issuance/api-reference) |
 
 ```text
 access_gate            ← passes, gates, commission (PlatformConfig)
@@ -95,9 +95,9 @@ clients is on the user-documentation site: [Walrus client](https://docs.meddlewa
 
 | Service | Source | Hosted instance |
 | --- | --- | --- |
-| access-gate gateway (NFT-gated reverse proxy; the Rust Cloudflare Worker, the Rust/Axum server or the superseded TypeScript Worker) | [`access-gate-gateway`](https://github.com/meddleware-org/access-gate-gateway) | in front of the Walrus relay |
+| access-gate gateway (NFT-gated reverse proxy; the Rust Cloudflare Worker, the Rust/Axum server or the superseded TypeScript Worker) | [`access-gate-gateway`](https://github.com/meddleware-hq/access-gate-gateway) | in front of the Walrus relay |
 | Walrus upload relay (Mysten `walrus-upload-relay`, tip-charging) | upstream image | `https://sui-walrus-storage-relay-testnet.meddleware.dev` (through the gateway; `/v1/tip-config` is public) |
-| Read indexer (display data, never authorisation) | [`sui-indexer`](https://github.com/meddleware-org/sui-indexer) | `https://sui-indexer.meddleware.dev` |
+| Read indexer (display data, never authorisation) | [`sui-indexer`](https://github.com/meddleware-hq/sui-indexer) | `https://sui-indexer.meddleware.dev` |
 
 ::: tip Using the Sui MCP
 If you have the `sui-docs` MCP configured (`https://sui.mcp.kapa.ai`), consult it for current Sui framework types, SDK patterns and

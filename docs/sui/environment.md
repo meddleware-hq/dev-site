@@ -64,7 +64,7 @@ Clone the package you need (for example `access_gate`) and publish it with `test
 environment and resolves dependencies to ephemeral addresses:
 
 ```bash
-git clone https://github.com/meddleware-org/access-gate-sui.git
+git clone https://github.com/meddleware-hq/access-gate-sui.git
 cd access-gate-sui
 sui move test --build-env testnet          # hermetic unit tests
 sui client test-publish --build-env localnet --gas-budget 200000000

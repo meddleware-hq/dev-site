@@ -8,7 +8,7 @@ description: "Install @meddleware/token-issuance-client, describe a coin with To
 [User docs →](https://docs.meddleware.co.uk/blockchain/sui/token-issuance/) | [On-chain overview →](/sui/onchain/token-issuance/overview)
 
 [`@meddleware/token-issuance-client`](https://www.npmjs.com/package/@meddleware/token-issuance-client) deploys Sui coins from
-[`@meddleware/token-issuance-template-sui`](https://github.com/meddleware-org/token-issuance-template-sui) **without the Sui CLI**: the
+[`@meddleware/token-issuance-template-sui`](https://github.com/meddleware-hq/token-issuance-template-sui) **without the Sui CLI**: the
 Move rules, the compiled template and its patcher, the publish and finalize transactions, publish-result parsing, owned-token
 discovery and the downloadable source package. The Token Issuance app keeps only its UI, wallet wiring and form messages.
 

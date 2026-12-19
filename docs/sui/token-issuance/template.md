@@ -6,7 +6,7 @@ description: "How the compiled Move template is pinned and patched in the browse
 # The token template and its patcher
 
 Every Meddleware coin is built from one Move module, `token_issuance_template`, published as
-[`@meddleware/token-issuance-template-sui`](https://github.com/meddleware-org/token-issuance-template-sui). The Move source, its
+[`@meddleware/token-issuance-template-sui`](https://github.com/meddleware-hq/token-issuance-template-sui). The Move source, its
 constants and `init` are documented with the package: [on-chain overview](/sui/onchain/token-issuance/overview),
 [developer integration](/sui/onchain/token-issuance/dev-guide) and [API reference](/sui/onchain/token-issuance/api-reference). This
 page covers the client side: how the compiled module is carried and patched.

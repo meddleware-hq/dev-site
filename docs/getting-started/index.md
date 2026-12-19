@@ -36,29 +36,29 @@ holders of a gate's passes.
 
 ## Repositories
 
-Every component is its own repository under [github.com/meddleware-org](https://github.com/meddleware-org), with its own lockfile
+Every component is its own repository under [github.com/meddleware-hq](https://github.com/meddleware-hq), with its own lockfile
 and release: there is no monorepo install. All are licensed 0BSD.
 
 | Layer | Repository | npm package or image | Page |
 | --- | --- | --- | --- |
-| Move packages | [`access-gate-sui`](https://github.com/meddleware-org/access-gate-sui) | `@meddleware/access-gate-sui` | [Access Gate](/sui/access-gate/) |
-| Move packages | [`sealed-storage-sui`](https://github.com/meddleware-org/sealed-storage-sui) | `@meddleware/sealed-storage-sui` | [Sealed Storage](/sui/sealed-storage/) |
-| Move packages | [`token-issuance-template-sui`](https://github.com/meddleware-org/token-issuance-template-sui) | `@meddleware/token-issuance-template-sui` | [Token Issuance](/sui/token-issuance/template) |
-| TypeScript SDKs | [`access-gate-client`](https://github.com/meddleware-org/access-gate-client) | `@meddleware/access-gate-client` | [Access Gate](/sui/access-gate/) |
-| TypeScript SDKs | [`access-gate-gateway-client`](https://github.com/meddleware-org/access-gate-gateway-client) | `@meddleware/access-gate-gateway-client` | [Access Gate](/sui/access-gate/integration#proving-access-to-a-gateway) |
-| TypeScript SDKs | [`sealed-storage-client`](https://github.com/meddleware-org/sealed-storage-client) | `@meddleware/sealed-storage-client` | [Sealed Storage](/sui/sealed-storage/) |
-| TypeScript SDKs | [`walrus-storage-client`](https://github.com/meddleware-org/walrus-storage-client) | `@meddleware/walrus-storage-client` | [Walrus Storage](/sui/walrus-storage/) |
-| TypeScript SDKs | [`token-issuance-client`](https://github.com/meddleware-org/token-issuance-client) | `@meddleware/token-issuance-client` | [Token Issuance](/sui/token-issuance/) |
-| Services | [`access-gate-gateway`](https://github.com/meddleware-org/access-gate-gateway) | npm `@meddleware/access-gate-gateway`, crate and image `access-gate-gateway` | [Deploy the gateway](/sui/access-gate/gateway) |
-| Services | [`sui-indexer`](https://github.com/meddleware-org/sui-indexer) | image `quay.io/meddleware-org/sui-indexer` | [Read indexer](/sui/indexer) |
-| Shared libraries | [`wallet-adapter`](https://github.com/meddleware-org/wallet-adapter) | `@meddleware/wallet-adapter` | [wallet-adapter](/libraries/wallet-adapter) |
-| Shared libraries | [`web-utils`](https://github.com/meddleware-org/web-utils) | `@meddleware/web-utils` | [web-utils](/libraries/web-utils) |
-| Shared libraries | [`frontend-config`](https://github.com/meddleware-org/frontend-config) | `@meddleware/frontend-config` | [frontend-config](/libraries/frontend-config) |
-| Shared libraries | [`walrus-storage-kit`](https://github.com/meddleware-org/walrus-storage-kit) | `@meddleware/walrus-storage-kit` | [walrus-storage-kit](/libraries/walrus-storage-kit) |
-| Shared libraries | [`vitepress-theme`](https://github.com/meddleware-org/vitepress-theme) | `@meddleware/vitepress-theme` | [vitepress-theme](/libraries/vitepress-theme) |
-| Design system | [`design-tokens`](https://github.com/meddleware-org/design-tokens), [`ui`](https://github.com/meddleware-org/ui) | `@meddleware/design-tokens`, `@meddleware/ui` | [Design system](/design-system/) |
+| Move packages | [`access-gate-sui`](https://github.com/meddleware-hq/access-gate-sui) | `@meddleware/access-gate-sui` | [Access Gate](/sui/access-gate/) |
+| Move packages | [`sealed-storage-sui`](https://github.com/meddleware-hq/sealed-storage-sui) | `@meddleware/sealed-storage-sui` | [Sealed Storage](/sui/sealed-storage/) |
+| Move packages | [`token-issuance-template-sui`](https://github.com/meddleware-hq/token-issuance-template-sui) | `@meddleware/token-issuance-template-sui` | [Token Issuance](/sui/token-issuance/template) |
+| TypeScript SDKs | [`access-gate-client`](https://github.com/meddleware-hq/access-gate-client) | `@meddleware/access-gate-client` | [Access Gate](/sui/access-gate/) |
+| TypeScript SDKs | [`access-gate-gateway-client`](https://github.com/meddleware-hq/access-gate-gateway-client) | `@meddleware/access-gate-gateway-client` | [Access Gate](/sui/access-gate/integration#proving-access-to-a-gateway) |
+| TypeScript SDKs | [`sealed-storage-client`](https://github.com/meddleware-hq/sealed-storage-client) | `@meddleware/sealed-storage-client` | [Sealed Storage](/sui/sealed-storage/) |
+| TypeScript SDKs | [`walrus-storage-client`](https://github.com/meddleware-hq/walrus-storage-client) | `@meddleware/walrus-storage-client` | [Walrus Storage](/sui/walrus-storage/) |
+| TypeScript SDKs | [`token-issuance-client`](https://github.com/meddleware-hq/token-issuance-client) | `@meddleware/token-issuance-client` | [Token Issuance](/sui/token-issuance/) |
+| Services | [`access-gate-gateway`](https://github.com/meddleware-hq/access-gate-gateway) | npm `@meddleware/access-gate-gateway`, crate and image `access-gate-gateway` | [Deploy the gateway](/sui/access-gate/gateway) |
+| Services | [`sui-indexer`](https://github.com/meddleware-hq/sui-indexer) | image `quay.io/meddleware/sui-indexer` | [Read indexer](/sui/indexer) |
+| Shared libraries | [`wallet-adapter`](https://github.com/meddleware-hq/wallet-adapter) | `@meddleware/wallet-adapter` | [wallet-adapter](/libraries/wallet-adapter) |
+| Shared libraries | [`web-utils`](https://github.com/meddleware-hq/web-utils) | `@meddleware/web-utils` | [web-utils](/libraries/web-utils) |
+| Shared libraries | [`frontend-config`](https://github.com/meddleware-hq/frontend-config) | `@meddleware/frontend-config` | [frontend-config](/libraries/frontend-config) |
+| Shared libraries | [`walrus-storage-kit`](https://github.com/meddleware-hq/walrus-storage-kit) | `@meddleware/walrus-storage-kit` | [walrus-storage-kit](/libraries/walrus-storage-kit) |
+| Shared libraries | [`vitepress-theme`](https://github.com/meddleware-hq/vitepress-theme) | `@meddleware/vitepress-theme` | [vitepress-theme](/libraries/vitepress-theme) |
+| Design system | [`design-tokens`](https://github.com/meddleware-hq/design-tokens), [`ui`](https://github.com/meddleware-hq/ui) | `@meddleware/design-tokens`, `@meddleware/ui` | [Design system](/design-system/) |
 | Apps | `walrus-storage-ui`, `sealed-storage-ui`, `access-gate-ui`, `token-issuance-ui`, `treasury-ui`, `dashboard-ui` | static images built on `static-server` | [Local development](./local-dev) |
-| Documentation | [`docs-site`](https://github.com/meddleware-org/docs-site) (docs.meddleware.co.uk), [`dev-site`](https://github.com/meddleware-org/dev-site) (this site) | static images | [Local development](./local-dev#running-the-documentation-sites) |
+| Documentation | [`docs-site`](https://github.com/meddleware-hq/docs-site) (docs.meddleware.co.uk), [`dev-site`](https://github.com/meddleware-hq/dev-site) (this site) | static images | [Local development](./local-dev#running-the-documentation-sites) |
 
 ## Next steps
 

@@ -80,7 +80,7 @@ Each package is a standalone repository with its own lockfile: there is no monor
 directly:
 
 ```bash
-git clone https://github.com/meddleware-org/sealed-storage-client.git
+git clone https://github.com/meddleware-hq/sealed-storage-client.git
 cd sealed-storage-client && npm ci && npm test && npm run type-check
 ```
 

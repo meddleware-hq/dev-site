@@ -7,7 +7,7 @@ description: "How the Treasury console is built, what it reads, how it is config
 
 [User docs →](https://docs.meddleware.co.uk/blockchain/sui/treasury/) | [On-chain objects, events and JSON shapes →](./data)
 
-The Treasury console ([`treasury-ui`](https://github.com/meddleware-org/treasury-ui), `@meddleware/treasury-ui`) presents the platform
+The Treasury console ([`treasury-ui`](https://github.com/meddleware-hq/treasury-ui), `@meddleware/treasury-ui`) presents the platform
 treasury as an accounting view over revenue streams. Today there is one stream: the commission collected by `access_gate` on every
 paid pass, plus the activity of passes sold and used. It is **read-only** and holds no custody; the commission arithmetic and the
 10% cap are enforced on-chain by the `access_gate` package, and the console only reads and renders. Tabs: **Overview** (balance,

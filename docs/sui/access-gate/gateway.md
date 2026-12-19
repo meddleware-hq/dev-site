@@ -5,7 +5,7 @@ description: "The NFT-gated reverse proxy for any HTTP service. The wire protoco
 
 # Deploy the access-gate gateway
 
-[`access-gate-gateway`](https://github.com/meddleware-org/access-gate-gateway) is a generic **NFT-gated reverse proxy**: put it in front
+[`access-gate-gateway`](https://github.com/meddleware-hq/access-gate-gateway) is a generic **NFT-gated reverse proxy**: put it in front
 of any HTTP service (an upload relay, a website, an API) and only holders of an `access_gate` pass get through. It issues challenge
 nonces, verifies wallet-signed access proofs and pass ownership on-chain, rate-limits per address, and proxies authorised requests to
 the upstream. It issues no sessions or tokens of its own: every request carries a fresh proof.
@@ -15,7 +15,7 @@ the upstream. It issues no sessions or tokens of its own: every request carries 
 The decision logic exists **once**, in the Rust crate `access-gate-gateway-core` (proof decoding, Sui signature verification, the
 allow or deny decision, the Sui reads, the nonce, rate and redemption state machines, the header, path and configuration policy and the
 request flow). A gateway is a thin adapter that supplies only I/O. All implementations serve the same wire protocol and are tested
-against the same [conformance vectors](https://github.com/meddleware-org/access-gate-gateway/tree/main/conformance).
+against the same [conformance vectors](https://github.com/meddleware-hq/access-gate-gateway/tree/main/conformance).
 
 | Implementation | Directory | Distributed as | State (nonces, rates, redemptions) | Request bodies |
 | --- | --- | --- | --- | --- |
@@ -38,7 +38,7 @@ self-hosting but is not deployed by Meddleware. All of them query the chain over
 ## The wire protocol
 
 The decoding rules and the conformance vectors are owned by
-[`@meddleware/access-gate-gateway-client`](https://github.com/meddleware-org/access-gate-gateway-client#wire-protocol); clients build
+[`@meddleware/access-gate-gateway-client`](https://github.com/meddleware-hq/access-gate-gateway-client#wire-protocol); clients build
 proofs with `buildAccessProof` (see [proving access to a gateway](./integration#proving-access-to-a-gateway)).
 
 | Route | Auth | Behaviour |
@@ -105,9 +105,9 @@ misconfigured` and log the reason), never a weaker mode. The shared variables:
 | `ALLOW_INSECURE_HTTP` | | none | `1` permits `http://` for `UPSTREAM_URL`, `SUI_RPC_URL`, `GATEWAY_ORIGIN` and `ALLOWED_ORIGINS` (localnet, an in-cluster upstream) |
 
 The table summarises the shared core; the READMEs hold the complete tables and may add settings:
-[Rust Worker](https://github.com/meddleware-org/access-gate-gateway/blob/main/worker/README.md),
-[Rust/Axum](https://github.com/meddleware-org/access-gate-gateway/blob/main/gateway-rust/README.md#configuration-environment-variables),
-[TypeScript Worker](https://github.com/meddleware-org/access-gate-gateway/blob/main/gateway-workers/README.md#full-configuration-reference).
+[Rust Worker](https://github.com/meddleware-hq/access-gate-gateway/blob/main/worker/README.md),
+[Rust/Axum](https://github.com/meddleware-hq/access-gate-gateway/blob/main/gateway-rust/README.md#configuration-environment-variables),
+[TypeScript Worker](https://github.com/meddleware-hq/access-gate-gateway/blob/main/gateway-workers/README.md#full-configuration-reference).
 
 Implementation-specific settings:
 
@@ -125,7 +125,7 @@ toolchain and documents the shadow-deploy, cutover and rollback runbook Meddlewa
 overwritten on every deploy and so hold public values only, and the credentials as secrets:
 
 ```bash
-git clone https://github.com/meddleware-org/access-gate-gateway.git
+git clone https://github.com/meddleware-hq/access-gate-gateway.git
 cd access-gate-gateway/worker
 npm ci
 rustup target add wasm32-unknown-unknown

@@ -12,14 +12,14 @@ each part's own repository (or its page on this site) has them, and each link be
 ## The order
 
 1. **A server.** Any Linux host that runs containers. Meddleware's own runs on a Kubernetes cluster, built from an unattended
-   install by [`node-provisioning`](https://github.com/meddleware-org/node-provisioning) (a signed tool that builds the install image and the node setup);
+   install by [`node-provisioning`](https://github.com/meddleware-hq/node-provisioning) (a signed tool that builds the install image and the node setup);
    that is optional, and nothing below needs Kubernetes.
-2. **The static apps and sites.** Every tool's interface is a set of static files. [`static-server`](https://github.com/meddleware-org/static-server) is the small
+2. **The static apps and sites.** Every tool's interface is a set of static files. [`static-server`](https://github.com/meddleware-hq/static-server) is the small
    server (a container image) every one of ours is built on top of; its README covers configuration and the security headers it sets.
 3. **The services a tool needs.** Pick the tool you want to offer and run only what its row says it needs.
-4. **Sign-in, only for the parts that have an operator console.** [`accounts`](https://github.com/meddleware-org/accounts) is the Keycloak image with our
-   login theme and the realm as code, and [`wallet-oidc`](https://github.com/meddleware-org/wallet-oidc) adds sign-in with a wallet. The contract between
-   them and the services is in [`identity-contract`](https://github.com/meddleware-org/identity-contract); any provider that passes its test suite can replace Keycloak.
+4. **Sign-in, only for the parts that have an operator console.** [`accounts`](https://github.com/meddleware-hq/accounts) is the Keycloak image with our
+   login theme and the realm as code, and [`wallet-oidc`](https://github.com/meddleware-hq/wallet-oidc) adds sign-in with a wallet. The contract between
+   them and the services is in [`identity-contract`](https://github.com/meddleware-hq/identity-contract); any provider that passes its test suite can replace Keycloak.
 
 ## What each part needs
 
@@ -34,7 +34,7 @@ each part's own repository (or its page on this site) has them, and each link be
 | `registry-token-service` and `registry-auth-proxy` | a container registry with sign-in and per-organisation permissions | a registry (`distribution`), sign-in and OpenFGA | each repository's Quick start |
 | `status-ui` and `platform-probe` | the status page and the checks behind it | nothing but the services they probe | each repository's Environment or Configuration section |
 
-The on-chain contracts the tools use ([`access-gate-sui`](https://github.com/meddleware-org/access-gate-sui), `sealed-storage-sui`, `token-issuance-template-sui`,
+The on-chain contracts the tools use ([`access-gate-sui`](https://github.com/meddleware-hq/access-gate-sui), `sealed-storage-sui`, `token-issuance-template-sui`,
 `chain-payments-sui`) are published to a Sui network once; you either use the published packages or publish your own and point the clients at them.
 
 ## Where the detail lives

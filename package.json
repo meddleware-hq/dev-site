@@ -7,7 +7,7 @@
   "license": "0BSD",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/meddleware-org/dev-site.git"
+    "url": "git+https://github.com/meddleware-hq/dev-site.git"
   },
   "type": "module",
   "files": [

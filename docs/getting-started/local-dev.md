@@ -11,7 +11,7 @@ Each app is a Vite single-page application in its own repository: `walrus-storag
 `token-issuance-ui`, `treasury-ui` and `dashboard-ui`.
 
 ```bash
-git clone https://github.com/meddleware-org/walrus-storage-ui.git
+git clone https://github.com/meddleware-hq/walrus-storage-ui.git
 cd walrus-storage-ui
 npm ci
 cp .env.example .env.local    # optional: the variables you want to change (see the file)
@@ -49,14 +49,14 @@ Ids, fees and addresses can only be changed at build time.
 Both sites are VitePress. Each repository imports the on-chain pages of the Move packages when it starts (`gen:onchain`).
 
 ```bash
-git clone https://github.com/meddleware-org/dev-site.git
+git clone https://github.com/meddleware-hq/dev-site.git
 cd dev-site
 npm ci
 npm run dev    # http://localhost:5173, this site
 ```
 
 ```bash
-git clone https://github.com/meddleware-org/docs-site.git
+git clone https://github.com/meddleware-hq/docs-site.git
 cd docs-site
 npm ci
 npm run dev    # gen:api (TypeDoc) and gen:onchain run first
@@ -98,7 +98,7 @@ sui start --with-faucet --force-regenesis   # gRPC and RPC on :9000, faucet on :
 sui client new-env --alias localnet --rpc http://127.0.0.1:9000
 sui client switch --env localnet
 sui client faucet
-git clone https://github.com/meddleware-org/access-gate-sui.git && cd access-gate-sui
+git clone https://github.com/meddleware-hq/access-gate-sui.git && cd access-gate-sui
 sui move test --build-env testnet
 sui client test-publish --build-env localnet --gas-budget 200000000
 ```

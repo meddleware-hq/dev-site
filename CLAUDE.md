@@ -121,7 +121,7 @@ the pages here. Keep these URLs stable (other repositories link to them): `/sui/
 ## Sister site
 
 `repos/docs-site/` (`docs.meddleware.co.uk`) is the sister site. k8s manifests live at `post-bootstrap/dev-site/` in the infrastructure workspace.
-Image: `quay.io/meddleware-org/dev-site`.
+Image: `quay.io/meddleware/dev-site`.
 
 ## Design-system pages
 

@@ -7,7 +7,7 @@ toolchain versions, the Sui SDKs and Move packages, the services, the shared lib
 [VitePress](https://vitepress.dev) through the shared `@meddleware/vitepress-theme`. User-facing documentation and the generated SDK
 reference live in `docs-site`.
 
-- **Image:** `quay.io/meddleware-org/dev-site`, built on `quay.io/meddleware-org/static-server` (see `Dockerfile`; the CSP is a build argument checked by `npm run check:csp`).
+- **Image:** `quay.io/meddleware/dev-site`, built on `quay.io/meddleware/static-server` (see `Dockerfile`; the CSP is a build argument checked by `npm run check:csp`).
 - **Context for contributors and agents:** [CLAUDE.md](CLAUDE.md); the security review is `docs/audit/dev-site-audit.md`.
 - **Licence:** BSD Zero Clause ([0BSD](LICENSE)).
 

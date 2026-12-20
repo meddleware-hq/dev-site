@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.0.57] - 2026-12-20
+
+### Changed
+
+- The site header's GitHub link points at `meddleware-hq`: `@meddleware/vitepress-theme` moves to 0.0.12.
+
 ## [0.0.56] - 2026-12-20
 
 ### Changed

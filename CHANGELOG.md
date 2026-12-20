@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.0.56] - 2026-12-20
+
+### Changed
+
+- The on-chain documentation pages are generated from the newest `@meddleware/access-gate-sui`, `sealed-storage-sui` and `token-issuance-template-sui`, so their "Canonical source" links point at the `meddleware-hq` repositories instead of the old owner.
+
 ## [0.0.55] - 2026-12-19
 
 ### Changed

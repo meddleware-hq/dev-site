@@ -1,6 +1,11 @@
 # Changelog — @meddleware/dev
 
-## [Unreleased]
+## [0.0.58] - 2026-12-20
+
+### Changed
+
+- Platform packages moved to their latest releases (`@meddleware/design-tokens` 0.1.19, `@meddleware/ui` 0.1.52, `@meddleware/vitepress-theme` 0.0.13, `@meddleware/access-gate-client` 0.0.20, `@meddleware/access-gate-gateway-client` 0.0.28, `@meddleware/frontend-config` 0.0.24, `@meddleware/sealed-storage-client` 0.0.33, `@meddleware/token-issuance-client` 0.0.23, `@meddleware/wallet-adapter` 0.0.29, `@meddleware/walrus-storage-client` 0.0.42, `@meddleware/web-utils` 0.0.10).
+- The browser-test workflow is read from `meddleware-hq/web-foundation` (the foundation packages moved into that one repository).
 
 ## [0.0.57] - 2026-12-20
 

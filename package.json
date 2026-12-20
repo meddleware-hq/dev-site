@@ -1,6 +1,6 @@
 {
   "name": "@meddleware/dev-site",
-  "version": "0.0.57",
+  "version": "0.0.58",
   "description": "Meddleware developer documentation site (meddleware.dev) — VitePress. Integration guides, design system usage, and Sui development patterns.",
   "homepage": "https://meddleware.dev/",
   "author": "Meddleware <dev@meddleware.co.uk>",
@@ -48,23 +48,23 @@
     "access": "public"
   },
   "dependencies": {
-    "@meddleware/design-tokens": "^0.1.18",
-    "@meddleware/ui": "^0.1.51",
-    "@meddleware/vitepress-theme": "^0.0.12"
+    "@meddleware/design-tokens": "^0.1.19",
+    "@meddleware/ui": "^0.1.52",
+    "@meddleware/vitepress-theme": "^0.0.13"
   },
   "devDependencies": {
     "@lhci/cli": "^0.16.1",
-    "@meddleware/access-gate-client": "^0.0.19",
-    "@meddleware/access-gate-gateway-client": "^0.0.27",
+    "@meddleware/access-gate-client": "^0.0.20",
+    "@meddleware/access-gate-gateway-client": "^0.0.28",
     "@meddleware/access-gate-sui": "^0.0.18",
-    "@meddleware/frontend-config": "^0.0.23",
-    "@meddleware/sealed-storage-client": "^0.0.32",
+    "@meddleware/frontend-config": "^0.0.24",
+    "@meddleware/sealed-storage-client": "^0.0.33",
     "@meddleware/sealed-storage-sui": "^0.0.16",
-    "@meddleware/token-issuance-client": "^0.0.22",
+    "@meddleware/token-issuance-client": "^0.0.23",
     "@meddleware/token-issuance-template-sui": "^1.0.17",
-    "@meddleware/wallet-adapter": "^0.0.28",
-    "@meddleware/walrus-storage-client": "^0.0.41",
-    "@meddleware/web-utils": "^0.0.9",
+    "@meddleware/wallet-adapter": "^0.0.29",
+    "@meddleware/walrus-storage-client": "^0.0.42",
+    "@meddleware/web-utils": "^0.0.10",
     "@mysten/seal": "^2.0.4",
     "@mysten/sui": "^3.1.1",
     "@mysten/walrus": "^2.0.4",

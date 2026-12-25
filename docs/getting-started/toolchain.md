@@ -34,18 +34,18 @@ suiup install sui@testnet
 suiup install walrus@testnet
 
 # The Sui version the Move packages' CI uses
-suiup install sui@testnet-v1.85.2
-suiup switch sui@testnet-v1.85.2
+suiup install sui@testnet-v1.86.1
+suiup switch sui@testnet-v1.86.1
 
 # Verify
-sui --version     # sui 1.85.2-…
-walrus --version  # walrus 1.60.2-… (the mainnet channel; the testnet channel is 1.61.0)
+sui --version     # sui 1.86.1-…
+walrus --version  # walrus 1.62.0-… (the mainnet and testnet channels are both 1.62.0)
 ```
 
 | Tool | Version the repositories use | Where it is pinned |
 | --- | --- | --- |
-| `sui` | testnet `v1.85.2` (mainnet `v1.85.2` for a mainnet publish) | `suiup install sui@testnet-v1.85.2` in the Move packages' `move-ci.yml`, and in the integration workflows of `walrus-storage-client`, `walrus-storage-kit` and `token-issuance-client` |
-| `walrus` | mainnet `v1.60.2`, testnet `v1.61.0` | the default on the maintainers' machines (`suiup show`); the SDKs do not need the binary |
+| `sui` | testnet `v1.86.1` (mainnet `v1.86.1` for a mainnet publish) | `suiup install sui@testnet-v1.86.1` in the Move packages' `move-ci.yml`, and in the integration workflows of `walrus-storage-client`, `walrus-storage-kit` and `token-issuance-client` |
+| `walrus` | mainnet `v1.62.0`, testnet `v1.62.0` | the default on the maintainers' machines (`suiup show`); the SDKs do not need the binary |
 | `suiup` | `0.1.1` in CI | the `token-issuance-client` localnet workflow pins the release and checks its checksum |
 
 Check what is installed and what is newer:

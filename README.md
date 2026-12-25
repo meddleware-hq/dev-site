@@ -1,7 +1,7 @@
 # @meddleware/dev-site
 
-Developer documentation for the Meddleware platform at [`meddleware.dev`](https://meddleware.dev) (the machine zone's apex; `dev.meddleware.co.uk`
-redirects to it), for developers who integrate the SDKs, self-host a relay, gateway or indexer, or contribute: getting started and the real
+Developer documentation for the Meddleware platform at [`meddleware.dev`](https://meddleware.dev) (the machine zone's apex)
+for developers who integrate the SDKs, self-host a relay, gateway or indexer, or contribute: getting started and the real
 toolchain versions, the Sui SDKs and Move packages, the services, the shared libraries (`wallet-adapter`, `web-utils`, `frontend-config`,
 `walrus-storage-kit`, `vitepress-theme`) and the design system (`@meddleware/design-tokens`, `@meddleware/ui`). Built with
 [VitePress](https://vitepress.dev) through the shared `@meddleware/vitepress-theme`. User-facing documentation and the generated SDK

@@ -34,7 +34,7 @@ secret. The variables shared by the apps:
 
 | Variable | Default | Notes |
 | --- | --- | --- |
-| `VITE_NETWORK` | `testnet` | `testnet` or `mainnet` for the standalone build; the token issuance also accepts `localnet`. An embedded view follows the host's network selector |
+| `VITE_NETWORK` | `testnet` | `testnet` or `mainnet` for the standalone build. Token issuance does not read it: its page has a network selector, and `?network=localnet` in the link opens it on a local network. An embedded view follows the host's network selector |
 | `VITE_DOCS_URL`, `VITE_DEV_URL` | the tool's page on docs.meddleware.co.uk and meddleware.dev | Footer links, handed to `AppToolShell` |
 | `VITE_RPC_TESTNET`, `VITE_RPC_MAINNET` | the public Mysten fullnodes | gRPC-web endpoint overrides (token issuance) |
 | `VITE_INDEXER_URL` | none | A [read indexer](/sui/indexer) for event history; reads fall back to the full node |
